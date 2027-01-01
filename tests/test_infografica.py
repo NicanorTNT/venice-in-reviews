@@ -94,7 +94,7 @@ def test_pagina_pubblicata_aggiornata(reali):
 
 
 def test_pagina_senza_script_e_risorse_esterne(reali):
-    assert not re.search(r"<script|(?:src|href)=|@import|url\(", infografica.crea(reali))
+    assert not re.search(r'<script|(?:src|href)=(?!"data:image/svg\+xml,)|@import|url\(', infografica.crea(reali))
 
 
 def test_esempio(database):

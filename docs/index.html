@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quanti luoghi fanno Venezia?</title>
+<meta name="description" content="Un'infografica sulle recensioni di Venezia: da pochi luoghi famosi a tanti, dal 2012 al 2023.">
+<style>
+/* Un manifesto: ha i suoi colori, uguali con il tema chiaro e con quello scuro. */
+:root {
+  color-scheme: dark;
+  --fondo: #0b4446; --acqua: #115a5b; --riflesso: #1b6f6f; --testo: #f1f7f4; --secondo: #b5d3cc;
+  --marco: #ff7a5c; --citta: #dbe9e4; --tour: #ffc430; --costa: #69b7f0;
+  --marco-righe: repeating-linear-gradient(-45deg, var(--marco) 0 6px, #7c1f12 6px 10px);
+  font: 1.125rem/1.5 "Palatino Linotype", Palatino, "Book Antiqua", "URW Palladio L", serif;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--fondo); color: var(--testo); overflow-x: clip; }
+h1, h2, p, ol, ul, figure { margin: 0; padding: 0; }
+h1, h2 { font-weight: 400; line-height: 1.08; text-wrap: balance; }
+ol, ul { list-style: none; }
+main { max-width: 72rem; margin-inline: auto; padding: 3.5rem 1.5rem 4rem; }
+.avviso { padding: .7rem 1.5rem; background: var(--tour); color: #221900; }
+.z0 { --c: var(--marco); --t: var(--marco-righe); }
+.z1 { --c: var(--citta); --t: var(--citta); }
+.z2 { --c: var(--tour); --t: var(--tour); }
+.z3 { --c: var(--costa); --t: var(--costa); }
+
+header { display: grid; gap: 1rem; }
+h1 { font-size: clamp(2.6rem, 7.6vw, 5.6rem); letter-spacing: -.015em; }
+header p { max-width: 44rem; }
+.apertura { font-size: clamp(1.3rem, 2.6vw, 1.75rem); line-height: 1.3; }
+.legenda { display: flex; flex-wrap: wrap; gap: .4rem 1.75rem; margin-top: .5rem; }
+.legenda li { display: flex; align-items: center; gap: .55rem; }
+.legenda b { width: .7rem; height: 1.7rem; border-radius: .35rem .35rem 0 0; background: var(--t); }
+
+/* Le tre lagune */
+.laguna { --passo: 27px; --alto: 17px; display: grid; grid-template-columns: 10.5rem minmax(0, 1fr); align-items: end; position: relative; padding: 7.5rem 0 5rem; }
+.laguna::before {
+  content: ""; position: absolute; inset: auto calc(50% - 50vw) 1.5rem; height: 3.5rem;
+  background: linear-gradient(var(--riflesso) 0 2px, var(--acqua) 2px);
+}
+.laguna + .laguna { padding-top: 5.5rem; }
+.laguna h2 { display: grid; line-height: 1; font-size: 1.35rem; padding-bottom: .9rem; }
+.laguna h2 strong { font-weight: 400; font-size: 7rem; line-height: .95; letter-spacing: -.03em; }
+.laguna h2 span:first-child { color: var(--secondo); }
+.pali { display: flex; align-items: flex-end; }
+.pali li { flex: 0 1 var(--passo); min-width: 0; height: calc(var(--q) * var(--alto)); position: relative; }
+.pali li::before, .pali li::after { content: ""; position: absolute; left: 16%; right: 16%; background: var(--t); }
+.pali li::before { inset-block: 0; border-radius: 99px 99px 0 0; transform-origin: bottom; animation: sali .8s cubic-bezier(.2, .8, .3, 1) backwards; }
+.pali li::after { top: 100%; height: min(100%, 2.6rem); opacity: .2; }
+@keyframes sali { from { transform: scaleY(0); } }
+.pali b {
+  position: absolute; bottom: calc(100% + .35rem); left: 50%; font-weight: 400; font-size: 1rem; line-height: 1; white-space: nowrap;
+  transform-origin: 0 100%; transform: rotate(-48deg);
+}
+.pali span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* I blocchi sotto */
+.blocco { display: grid; grid-template-columns: minmax(0, 19rem) minmax(0, 1fr); gap: 2rem 4rem; padding-top: 5.5rem; align-items: start; }
+.blocco.largo { grid-template-columns: minmax(0, 1fr); gap: 0; }
+.blocco.largo .testo { max-width: 34rem; }
+.testo { display: grid; gap: .9rem; }
+.blocco h2, footer h2 { font-size: 2.1rem; }
+.nota { color: var(--secondo); font-size: 1rem; }
+.anni { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: end; gap: .5rem; text-align: center; }
+.anni li { display: grid; gap: .35rem; }
+.anni strong { font-weight: 400; font-size: 1.6rem; line-height: 1; }
+.anni i { display: flex; flex-direction: column-reverse; gap: 2px; }
+.anni b { height: 7px; background: var(--c); }
+.anni b.z0 { background: var(--t); }
+.anni span { color: var(--secondo); font-size: 1rem; }
+.anni small { font-size: inherit; }
+.tre { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.25rem; }
+.cento { display: grid; grid-template-columns: repeat(10, 1fr); gap: 3px; }
+.cento b { aspect-ratio: 1; background: var(--t); }
+figcaption { margin-top: .5rem; font-size: 1.35rem; }
+table { border-collapse: collapse; width: 100%; }
+caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+th { font-weight: 400; text-align: left; }
+thead th { color: var(--secondo); text-align: right; }
+td { text-align: right; font-size: 1.9rem; line-height: 1.1; }
+tbody th, tbody td { padding: .7rem 0; border-top: 1px solid var(--riflesso); }
+tbody td, thead th { width: 5.5rem; }
+.marea { position: relative; height: 17rem; margin-top: 3.5rem; }
+.marea svg { display: block; width: 100%; height: 100%; overflow: hidden; }
+.marea .costa { fill: var(--costa); }
+.marea .marco { fill: none; stroke: var(--marco); stroke-width: 5; vector-effect: non-scaling-stroke; }
+.marea p { position: absolute; white-space: nowrap; transform: translate(-50%, calc(-100% - .5rem)); line-height: 1.1; }
+.marea p.z0 { transform: translate(-92%, calc(-100% - .5rem)); }
+.mesi { display: grid; grid-template-columns: repeat(12, 1fr); text-align: center; padding-top: .5rem; color: var(--secondo); }
+.paesi { display: grid; gap: .75rem; }
+.paesi li { display: flex; align-items: stretch; gap: 2px; min-height: 4rem; }
+.paesi span { flex: none; width: 4rem; align-self: center; font-size: 1.35rem; }
+.paesi b { flex-basis: 0; min-width: 0; padding: .55rem .7rem; font-weight: 400; line-height: 1.2; }
+.paesi i { font-style: normal; }
+.paesi strong { display: block; font-weight: 400; font-size: 1.5rem; }
+.it { background: #b9e3d8; color: #06292b; }
+.us { background: #62a99e; color: #06292b; }
+.al { background: var(--acqua); }
+footer { margin-top: 5.5rem; padding-top: 2rem; border-top: 2px solid var(--riflesso); display: grid; gap: .8rem; }
+footer p { max-width: 46rem; }
+
+@media (max-width: 52rem) {
+  .blocco { grid-template-columns: minmax(0, 1fr); padding-top: 4.5rem; }
+}
+@media (max-width: 40rem) {
+  main { padding: 2rem 1rem 3rem; }
+  .laguna { --alto: 13px; grid-template-columns: minmax(0, 1fr); padding-top: 3rem; }
+  .laguna h2 { display: flex; align-items: baseline; gap: .5rem; padding-bottom: 7.2rem; }
+  .laguna h2 strong { font-size: 4rem; }
+  .pali b { font-size: .95rem; }
+  .pali .fitta { display: none; }
+  .anni { gap: 3px; }
+  .anni strong { font-size: 1.15rem; }
+  .anni span { font-size: .95rem; }
+  .anni small { display: none; }
+  .anni span::before { content: "’"; }
+  .tre { gap: 1rem; }
+  .cento { gap: 1px; }
+  tbody td, thead th { width: 3.4rem; }
+  td { font-size: 1.5rem; }
+  .marea { height: 12rem; }
+  .marea p span { display: none; }
+  .mesi { font-size: .85rem; }
+  /* L'anno passa sopra la barra e i nomi restano solo sulla prima. */
+  .paesi li { flex-wrap: wrap; min-height: 0; }
+  .paesi span { width: 100%; }
+  .paesi b { padding: .5rem 2px; font-size: .9rem; text-align: center; }
+  .paesi strong { font-size: .88rem; }
+  .paesi li + li i { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+@media (prefers-reduced-motion: reduce) { .pali li::before { animation: none; } }
+@media print { body { print-color-adjust: exact; } }
+
+</style>
+</head>
+<body>
+
+<main>
+<header>
+  <h1>Quanti luoghi fanno Venezia?</h1>
+  <p class="apertura">Nel 2012 metà delle recensioni sulla città e la sua costa riguardava 4 luoghi. Nel 2023 ne servono 34.</p>
+  <p>Ogni palo è un luogo, alto quanto la sua quota di recensioni. Messi uno sopra l'altro, i pali di un anno arrivano sempre più o meno alla stessa altezza: metà del totale.</p>
+  <ul class="legenda">
+    <li><b class="z0"></b>San Marco</li><li><b class="z1"></b>Resto della città</li><li><b class="z2"></b>Tour e mezzi</li><li><b class="z3"></b>Costa e terraferma</li>
+  </ul>
+</header>
+
+<section class="laguna"><h2><span>2012</span> <strong>4</strong> <span>luoghi</span></h2>
+<ol class="pali"><li class="z1" style="--q:18.6" title="Canal Grande, 18,6%"><b aria-hidden="true">Canal Grande</b><span>Canal Grande, 18,6%</span></li><li class="z0" style="--q:14.0" title="Piazza San Marco, 14,0%"><b aria-hidden="true">Piazza San Marco</b><span>Piazza San Marco, 14,0%</span></li><li class="z0" style="--q:11.5" title="Basilica di San Marco, 11,5%"><b aria-hidden="true">Basilica di San Marco</b><span>Basilica di San Marco, 11,5%</span></li><li class="z0" style="--q:8.6" title="Palazzo Ducale, 8,6%"><b aria-hidden="true">Palazzo Ducale</b><span>Palazzo Ducale, 8,6%</span></li></ol></section>
+<section class="laguna"><h2><span>2019</span> <strong>14</strong> <span>luoghi</span></h2>
+<ol class="pali"><li class="z1" style="--q:7.9" title="Canal Grande, 7,9%"><b aria-hidden="true">Canal Grande</b><span>Canal Grande, 7,9%</span></li><li class="z0" style="--q:7.7" title="Piazza San Marco, 7,7%"><b aria-hidden="true">Piazza San Marco</b><span>Piazza San Marco, 7,7%</span></li><li class="z0" style="--q:6.5" title="Basilica di San Marco, 6,5%"><b aria-hidden="true">Basilica di San Marco</b><span>Basilica di San Marco, 6,5%</span></li><li class="z0" style="--q:6.4" title="Palazzo Ducale, 6,4%"><b aria-hidden="true">Palazzo Ducale</b><span>Palazzo Ducale, 6,4%</span></li><li class="z1" style="--q:5.6" title="Ponte di Rialto, 5,6%"><b aria-hidden="true">Ponte di Rialto</b><span>Ponte di Rialto, 5,6%</span></li><li class="z2" style="--q:3.2" title="Tour o trasporto, 3,2%"><span>Tour o trasporto, 3,2%</span></li><li class="z2" style="--q:2.2" title="Vaporetto, 2,2%"><b aria-hidden="true">Vaporetto</b><span>Vaporetto, 2,2%</span></li><li class="z0" style="--q:1.8" title="Campanile di San Marco, 1,8%"><b aria-hidden="true">Campanile di San Marco</b><span>Campanile di San Marco, 1,8%</span></li><li class="z2" style="--q:1.8" title="Tour o trasporto, 1,8%"><span>Tour o trasporto, 1,8%</span></li><li class="z2" style="--q:1.6" title="Tour o trasporto, 1,6%"><span>Tour o trasporto, 1,6%</span></li><li class="z2" style="--q:1.5" title="Tour o trasporto, 1,5%"><span>Tour o trasporto, 1,5%</span></li><li class="z1" style="--q:1.4" title="Spettacolo, 1,4%"><span>Spettacolo, 1,4%</span></li><li class="z1" style="--q:1.4" title="Collezione Guggenheim, 1,4%"><b aria-hidden="true" class=fitta>Collezione Guggenheim</b><span>Collezione Guggenheim, 1,4%</span></li><li class="z0" style="--q:1.4" title="Ponte dei Sospiri, 1,4%"><b aria-hidden="true" class=fitta>Ponte dei Sospiri</b><span>Ponte dei Sospiri, 1,4%</span></li></ol></section>
+<section class="laguna"><h2><span>2023</span> <strong>34</strong> <span>luoghi</span></h2>
+<ol class="pali"><li class="z2" style="--q:5.9" title="Tour o trasporto, 5,9%"><span>Tour o trasporto, 5,9%</span></li><li class="z2" style="--q:5.4" title="Tour o trasporto, 5,4%"><span>Tour o trasporto, 5,4%</span></li><li class="z2" style="--q:5.4" title="Tour o trasporto, 5,4%"><span>Tour o trasporto, 5,4%</span></li><li class="z2" style="--q:2.9" title="Tour o trasporto, 2,9%"><span>Tour o trasporto, 2,9%</span></li><li class="z0" style="--q:2.0" title="Palazzo Ducale, 2,0%"><b aria-hidden="true">Palazzo Ducale</b><span>Palazzo Ducale, 2,0%</span></li><li class="z0" style="--q:1.8" title="Basilica di San Marco, 1,8%"><b aria-hidden="true" class=fitta>Basilica di San Marco</b><span>Basilica di San Marco, 1,8%</span></li><li class="z2" style="--q:1.8" title="Tour o trasporto, 1,8%"><span>Tour o trasporto, 1,8%</span></li><li class="z2" style="--q:1.6" title="Tour o trasporto, 1,6%"><span>Tour o trasporto, 1,6%</span></li><li class="z0" style="--q:1.6" title="Piazza San Marco, 1,6%"><b aria-hidden="true">Piazza San Marco</b><span>Piazza San Marco, 1,6%</span></li><li class="z2" style="--q:1.6" title="Tour o trasporto, 1,6%"><span>Tour o trasporto, 1,6%</span></li><li class="z1" style="--q:1.3" title="Ponte di Rialto, 1,3%"><b aria-hidden="true" class=fitta>Ponte di Rialto</b><span>Ponte di Rialto, 1,3%</span></li><li class="z2" style="--q:1.3" title="Tour o trasporto, 1,3%"><span>Tour o trasporto, 1,3%</span></li><li class="z1" style="--q:1.3" title="Canal Grande, 1,3%"><b aria-hidden="true">Canal Grande</b><span>Canal Grande, 1,3%</span></li><li class="z2" style="--q:1.3" title="Tour o trasporto, 1,3%"><span>Tour o trasporto, 1,3%</span></li><li class="z1" style="--q:1.0" title="Harry&#x27;s Bar, 1,0%"><b aria-hidden="true" class=fitta>Harry&#x27;s Bar</b><span>Harry&#x27;s Bar, 1,0%</span></li><li class="z1" style="--q:1.0" title="Spettacolo, 1,0%"><span>Spettacolo, 1,0%</span></li><li class="z2" style="--q:1.0" title="Tour o trasporto, 1,0%"><span>Tour o trasporto, 1,0%</span></li><li class="z2" style="--q:0.9" title="Tour o trasporto, 0,9%"><span>Tour o trasporto, 0,9%</span></li><li class="z1" style="--q:0.9" title="Libreria Acqua Alta, 0,9%"><b aria-hidden="true">Libreria Acqua Alta</b><span>Libreria Acqua Alta, 0,9%</span></li><li class="z1" style="--q:0.8" title="Spettacolo, 0,8%"><span>Spettacolo, 0,8%</span></li><li class="z2" style="--q:0.8" title="Vaporetto, 0,8%"><b aria-hidden="true" class=fitta>Vaporetto</b><span>Vaporetto, 0,8%</span></li><li class="z2" style="--q:0.8" title="Tour o trasporto, 0,8%"><span>Tour o trasporto, 0,8%</span></li><li class="z2" style="--q:0.8" title="Tour o trasporto, 0,8%"><span>Tour o trasporto, 0,8%</span></li><li class="z2" style="--q:0.7" title="Tour o trasporto, 0,7%"><span>Tour o trasporto, 0,7%</span></li><li class="z3" style="--q:0.7" title="Caribe Bay, 0,7%"><b aria-hidden="true">Caribe Bay</b><span>Caribe Bay, 0,7%</span></li><li class="z2" style="--q:0.7" title="Tour o trasporto, 0,7%"><span>Tour o trasporto, 0,7%</span></li><li class="z2" style="--q:0.7" title="Tour o trasporto, 0,7%"><span>Tour o trasporto, 0,7%</span></li><li class="z0" style="--q:0.7" title="Campanile di San Marco, 0,7%"><b aria-hidden="true" class=fitta>Campanile di San Marco</b><span>Campanile di San Marco, 0,7%</span></li><li class="z2" style="--q:0.7" title="Tour o trasporto, 0,7%"><span>Tour o trasporto, 0,7%</span></li><li class="z2" style="--q:0.6" title="Tour o trasporto, 0,6%"><span>Tour o trasporto, 0,6%</span></li><li class="z2" style="--q:0.6" title="Tour o trasporto, 0,6%"><span>Tour o trasporto, 0,6%</span></li><li class="z2" style="--q:0.6" title="Tour o trasporto, 0,6%"><span>Tour o trasporto, 0,6%</span></li><li class="z2" style="--q:0.6" title="Tour o trasporto, 0,6%"><span>Tour o trasporto, 0,6%</span></li><li class="z2" style="--q:0.6" title="Tour o trasporto, 0,6%"><span>Tour o trasporto, 0,6%</span></li></ol></section>
+
+<section class="blocco">
+  <div class="testo"><h2>Il salto arriva con la pandemia</h2><p>Fino al 2018 bastavano al massimo 9 luoghi, nel 2019 erano 14. Con la pandemia diventano 27, e dal 2021 non si scende più sotto 34.</p><p class="nota">Ogni tacca è uno dei luoghi che fanno metà delle recensioni di quell'anno.</p></div>
+  <ol class="anni"><li><strong>4</strong> <i><b class=z0></b><b class=z0></b><b class=z0></b><b class=z1></b></i><span><small>20</small>12</span></li><li><strong>5</strong> <i><b class=z0></b><b class=z0></b><b class=z0></b><b class=z1></b><b class=z1></b></i><span><small>20</small>13</span></li><li><strong>6</strong> <i><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z1></b><b class=z1></b></i><span><small>20</small>14</span></li><li><strong>6</strong> <i><b class=z0></b><b class=z0></b><b class=z0></b><b class=z1></b><b class=z1></b><b class=z2></b></i><span><small>20</small>15</span></li><li><strong>7</strong> <i><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z1></b><b class=z1></b><b class=z2></b></i><span><small>20</small>16</span></li><li><strong>9</strong> <i><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z1></b><b class=z1></b><b class=z2></b><b class=z2></b><b class=z2></b></i><span><small>20</small>17</span></li><li><strong>8</strong> <i><b class=z0></b><b class=z0></b><b class=z0></b><b class=z1></b><b class=z1></b><b class=z2></b><b class=z2></b><b class=z2></b></i><span><small>20</small>18</span></li><li><strong>14</strong> <i><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b></i><span><small>20</small>19</span></li><li><strong>27</strong> <i><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b></i><span><small>20</small>20</span></li><li><strong>39</strong> <i><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z3></b></i><span><small>20</small>21</span></li><li><strong>36</strong> <i><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z3></b></i><span><small>20</small>22</span></li><li><strong>34</strong> <i><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z3></b></i><span><small>20</small>23</span></li></ol>
+</section>
+
+<section class="blocco">
+  <div class="testo"><h2>Dai palazzi ai tour</h2><p>Su 100 recensioni del 2012, 40 riguardavano San Marco e 7 un tour o un mezzo. Nel 2023 sono 7 e 61. E chi recensisce un tour scrive sempre meno del resto: nel 2018-2019 lo faceva il 18%, nel 2022-2023 il 5%.</p><p class="nota">Ogni quadrato è una recensione su cento.</p></div>
+  <div class="tre"><figure><div class="cento" role="img" aria-label="2012, su 100 recensioni: San Marco 39, Resto della città 52, Tour e mezzi 7, Costa e terraferma 2"><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z3></b><b class=z3></b></div><figcaption>2012</figcaption></figure>
+<figure><div class="cento" role="img" aria-label="2019, su 100 recensioni: San Marco 25, Resto della città 40, Tour e mezzi 31, Costa e terraferma 4"><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z3></b><b class=z3></b><b class=z3></b><b class=z3></b></div><figcaption>2019</figcaption></figure>
+<figure><div class="cento" role="img" aria-label="2023, su 100 recensioni: San Marco 7, Resto della città 27, Tour e mezzi 61, Costa e terraferma 5"><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z0></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z1></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z2></b><b class=z3></b><b class=z3></b><b class=z3></b><b class=z3></b><b class=z3></b></div><figcaption>2023</figcaption></figure></div>
+</section>
+
+<section class="blocco">
+  <div class="testo"><h2>E se il conto fosse sbagliato?</h2><p>Ho rifatto il conto in altri modi. I numeri cambiano, la direzione no.</p></div>
+  <table>
+    <caption>Quanti luoghi servono</caption>
+    <thead><tr><td></td><th scope="col">2012</th><th scope="col">2019</th><th scope="col">2023</th></tr></thead>
+    <tbody><tr><th scope="row">Come sopra</th><td>4</td><td>14</td><td>34</td></tr><tr><th scope="row">Senza tour e mezzi</th><td>4</td><td>6</td><td>30</td></tr><tr><th scope="row">Con 6.548 recensioni estratte a caso per ogni anno</th><td>4</td><td>14</td><td>34</td></tr><tr><th scope="row">Per arrivare a un quarto delle recensioni</th><td>2</td><td>4</td><td>7</td></tr><tr><th scope="row">Per arrivare a tre quarti</th><td>14</td><td>59</td><td>135</td></tr></tbody>
+  </table>
+</section>
+
+<section class="blocco largo">
+  <div class="testo"><h2>La costa ha la sua marea</h2><p>Giugno, luglio e agosto raccolgono il 69% delle recensioni sulla costa e il 29% di quelle su San Marco.</p></div>
+  <div class="marea"><svg viewBox="0 0 1100 300" preserveAspectRatio="none" role="img" aria-label="Quota di recensioni per mese. Costa: gen 2,5%, feb 1,2%, mar 1,7%, apr 4,1%, mag 5,7%, giu 14,0%, lug 22,6%, ago 32,0%, set 10,3%, ott 2,3%, nov 1,2%, dic 2,3%; San Marco: gen 4,7%, feb 6,7%, mar 7,8%, apr 9,4%, mag 10,4%, giu 9,3%, lug 9,3%, ago 10,1%, set 11,1%, ott 9,8%, nov 6,1%, dic 5,3%"><path class="costa" d="M-46 281 C-15 279 15 277 46 279 C76 280 107 289 138 290 C168 291 199 290 229 286 C260 281 290 271 321 266 C351 260 382 266 412 253 C443 239 474 206 504 183 C535 159 565 137 596 111 C626 86 657 15 688 32 C718 49 749 172 779 214 C810 255 840 268 871 281 C901 293 932 290 962 290 C993 290 1024 283 1054 281 C1085 279 1115 277 1146 279L1155 300 L-55 300Z"/><path class="marco" d="M-46 256 C-15 258 15 263 46 261 C76 259 107 248 138 244 C168 240 199 238 229 234 C260 231 290 225 321 221 C351 218 382 213 412 213 C443 213 474 221 504 222 C535 224 565 224 596 223 C626 221 657 218 688 215 C718 213 749 207 779 207 C810 208 840 211 871 218 C901 225 932 242 962 249 C993 255 1024 254 1054 256 C1085 258 1115 263 1146 261"/></svg><p class="z3" style="left:62.5%;top:10.7%">Costa<span>, ago</span> 32%</p><p class="z0" style="left:37.5%;top:71.0%">San Marco<span>, mag</span> 10%</p></div><ol class="mesi"><li>gen</li><li>feb</li><li>mar</li><li>apr</li><li>mag</li><li>giu</li><li>lug</li><li>ago</li><li>set</li><li>ott</li><li>nov</li><li>dic</li></ol>
+</section>
+
+<section class="blocco">
+  <div class="testo"><h2>Nel 2021 quasi metà di chi scrive è italiano</h2><p>Erano il 17% nel 2019 e tornano al 18% nel 2023. Gli americani intanto passano dal 18% al 30%.</p><p class="nota">Su 100 persone che indicano da dove vengono. Nel 2023 non lo fa il 49%.</p></div>
+  <ol class="paesi"><li><span>2019</span><b class="it" style="flex-grow:17"><i>Italia</i> <strong>17%</strong></b><b class="us" style="flex-grow:18"><i>Stati Uniti</i> <strong>18%</strong></b><b class="al" style="flex-grow:65"><i>Altri</i> <strong>65%</strong></b></li><li><span>2021</span><b class="it" style="flex-grow:48"><i>Italia</i> <strong>48%</strong></b><b class="us" style="flex-grow:10"><i>Stati Uniti</i> <strong>10%</strong></b><b class="al" style="flex-grow:42"><i>Altri</i> <strong>42%</strong></b></li><li><span>2023</span><b class="it" style="flex-grow:18"><i>Italia</i> <strong>18%</strong></b><b class="us" style="flex-grow:30"><i>Stati Uniti</i> <strong>30%</strong></b><b class="al" style="flex-grow:52"><i>Altri</i> <strong>52%</strong></b></li></ol>
+</section>
+
+<footer>
+  <h2>Come leggere questi numeri</h2>
+  <p>Vengono da 355.254 recensioni TripAdvisor di 1.850 attrazioni, tour e servizi di Venezia, Jesolo, Chioggia e dintorni, per visite dal 2012 al 2023. Le pagine di ristoranti e hotel non sono comprese. La raccolta è del 2024: i luoghi e i tour chiusi prima possono mancare, e i primi anni sembrare un po' più concentrati.</p>
+  <p>Una recensione non è una visita. Chi organizza un tour può invitare i clienti a scrivere, una piazza no: anche per questo i tour possono pesare di più. Non è quindi una prova che San Marco abbia meno visitatori.</p>
+  <p>La pagina contiene solo totali: niente recensioni né utenti, e gli organizzatori di tour non sono nominati. Il progetto non ha legami con TripAdvisor.</p>
+</footer>
+</main>
+</body>
+</html>

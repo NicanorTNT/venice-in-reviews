@@ -1,0 +1,1300 @@
+{
+ "recensioni": 355254,
+ "luoghi": 1850,
+ "campione": 6548,
+ "anni": {
+  "2012": {
+   "recensioni": 15799,
+   "luoghi": 215,
+   "meta": [
+    [
+     "Canal Grande",
+     1,
+     18.6
+    ],
+    [
+     "Piazza San Marco",
+     0,
+     14.0
+    ],
+    [
+     "Basilica di San Marco",
+     0,
+     11.5
+    ],
+    [
+     "Palazzo Ducale",
+     0,
+     8.6
+    ]
+   ],
+   "zone": [
+    39.5,
+    51.7,
+    6.6,
+    2.1
+   ],
+   "senza_tour": 4,
+   "stesso_numero": 4.0,
+   "quarto": 2,
+   "tre_quarti": 14
+  },
+  "2013": {
+   "recensioni": 21090,
+   "luoghi": 295,
+   "meta": [
+    [
+     "Canal Grande",
+     1,
+     16.2
+    ],
+    [
+     "Piazza San Marco",
+     0,
+     13.4
+    ],
+    [
+     "Basilica di San Marco",
+     0,
+     10.2
+    ],
+    [
+     "Palazzo Ducale",
+     0,
+     8.4
+    ],
+    [
+     "Collezione Guggenheim",
+     1,
+     3.8
+    ]
+   ],
+   "zone": [
+    37.7,
+    50.2,
+    9.7,
+    2.5
+   ],
+   "senza_tour": 4,
+   "stesso_numero": 5.0,
+   "quarto": 2,
+   "tre_quarti": 20
+  },
+  "2014": {
+   "recensioni": 30865,
+   "luoghi": 393,
+   "meta": [
+    [
+     "Canal Grande",
+     1,
+     14.4
+    ],
+    [
+     "Piazza San Marco",
+     0,
+     12.7
+    ],
+    [
+     "Basilica di San Marco",
+     0,
+     9.9
+    ],
+    [
+     "Palazzo Ducale",
+     0,
+     7.4
+    ],
+    [
+     "Ponte di Rialto",
+     1,
+     4.1
+    ],
+    [
+     "Campanile di San Marco",
+     0,
+     3.5
+    ]
+   ],
+   "zone": [
+    36.6,
+    50.9,
+    9.4,
+    3.1
+   ],
+   "senza_tour": 5,
+   "stesso_numero": 6.0,
+   "quarto": 2,
+   "tre_quarti": 25
+  },
+  "2015": {
+   "recensioni": 52572,
+   "luoghi": 513,
+   "meta": [
+    [
+     "Canal Grande",
+     1,
+     13.6
+    ],
+    [
+     "Piazza San Marco",
+     0,
+     11.6
+    ],
+    [
+     "Basilica di San Marco",
+     0,
+     9.5
+    ],
+    [
+     "Palazzo Ducale",
+     0,
+     8.3
+    ],
+    [
+     "Ponte di Rialto",
+     1,
+     4.9
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     3.2
+    ]
+   ],
+   "zone": [
+    36.2,
+    47.2,
+    12.8,
+    3.8
+   ],
+   "senza_tour": 5,
+   "stesso_numero": 6.0,
+   "quarto": 2,
+   "tre_quarti": 27
+  },
+  "2016": {
+   "recensioni": 66695,
+   "luoghi": 585,
+   "meta": [
+    [
+     "Canal Grande",
+     1,
+     11.2
+    ],
+    [
+     "Piazza San Marco",
+     0,
+     11.0
+    ],
+    [
+     "Basilica di San Marco",
+     0,
+     8.6
+    ],
+    [
+     "Palazzo Ducale",
+     0,
+     8.2
+    ],
+    [
+     "Ponte di Rialto",
+     1,
+     5.4
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     3.6
+    ],
+    [
+     "Ponte dei Sospiri",
+     0,
+     3.2
+    ]
+   ],
+   "zone": [
+    35.3,
+    44.5,
+    16.5,
+    3.7
+   ],
+   "senza_tour": 5,
+   "stesso_numero": 7.0,
+   "quarto": 3,
+   "tre_quarti": 28
+  },
+  "2017": {
+   "recensioni": 53030,
+   "luoghi": 708,
+   "meta": [
+    [
+     "Piazza San Marco",
+     0,
+     10.4
+    ],
+    [
+     "Canal Grande",
+     1,
+     9.8
+    ],
+    [
+     "Basilica di San Marco",
+     0,
+     7.6
+    ],
+    [
+     "Palazzo Ducale",
+     0,
+     7.2
+    ],
+    [
+     "Ponte di Rialto",
+     1,
+     5.8
+    ],
+    [
+     "Vaporetto",
+     2,
+     3.6
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     2.8
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     2.7
+    ],
+    [
+     "Ponte dei Sospiri",
+     0,
+     2.6
+    ]
+   ],
+   "zone": [
+    31.9,
+    45.0,
+    19.3,
+    3.9
+   ],
+   "senza_tour": 5,
+   "stesso_numero": 8.6,
+   "quarto": 3,
+   "tre_quarti": 35
+  },
+  "2018": {
+   "recensioni": 44317,
+   "luoghi": 811,
+   "meta": [
+    [
+     "Piazza San Marco",
+     0,
+     10.2
+    ],
+    [
+     "Canal Grande",
+     1,
+     9.0
+    ],
+    [
+     "Palazzo Ducale",
+     0,
+     7.2
+    ],
+    [
+     "Basilica di San Marco",
+     0,
+     7.1
+    ],
+    [
+     "Ponte di Rialto",
+     1,
+     6.8
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     5.5
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     3.5
+    ],
+    [
+     "Vaporetto",
+     2,
+     2.7
+    ]
+   ],
+   "zone": [
+    29.4,
+    41.8,
+    25.5,
+    3.3
+   ],
+   "senza_tour": 5,
+   "stesso_numero": 7.9,
+   "quarto": 3,
+   "tre_quarti": 39
+  },
+  "2019": {
+   "recensioni": 33694,
+   "luoghi": 976,
+   "meta": [
+    [
+     "Canal Grande",
+     1,
+     7.9
+    ],
+    [
+     "Piazza San Marco",
+     0,
+     7.7
+    ],
+    [
+     "Basilica di San Marco",
+     0,
+     6.5
+    ],
+    [
+     "Palazzo Ducale",
+     0,
+     6.4
+    ],
+    [
+     "Ponte di Rialto",
+     1,
+     5.6
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     3.2
+    ],
+    [
+     "Vaporetto",
+     2,
+     2.2
+    ],
+    [
+     "Campanile di San Marco",
+     0,
+     1.8
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.8
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.6
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.5
+    ],
+    [
+     "Spettacolo",
+     1,
+     1.4
+    ],
+    [
+     "Collezione Guggenheim",
+     1,
+     1.4
+    ],
+    [
+     "Ponte dei Sospiri",
+     0,
+     1.4
+    ]
+   ],
+   "zone": [
+    25.1,
+    39.9,
+    31.2,
+    3.8
+   ],
+   "senza_tour": 6,
+   "stesso_numero": 14.3,
+   "quarto": 4,
+   "tre_quarti": 59
+  },
+  "2020": {
+   "recensioni": 8758,
+   "luoghi": 742,
+   "meta": [
+    [
+     "Canal Grande",
+     1,
+     5.9
+    ],
+    [
+     "Piazza San Marco",
+     0,
+     5.7
+    ],
+    [
+     "Palazzo Ducale",
+     0,
+     5.2
+    ],
+    [
+     "Basilica di San Marco",
+     0,
+     4.5
+    ],
+    [
+     "Ponte di Rialto",
+     1,
+     4.0
+    ],
+    [
+     "Altro luogo",
+     1,
+     2.2
+    ],
+    [
+     "Vaporetto",
+     2,
+     1.9
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.7
+    ],
+    [
+     "Negozio o locale",
+     1,
+     1.5
+    ],
+    [
+     "Campanile di San Marco",
+     0,
+     1.4
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.3
+    ],
+    [
+     "Ponte dei Sospiri",
+     0,
+     1.3
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.2
+    ],
+    [
+     "Collezione Guggenheim",
+     1,
+     1.2
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.2
+    ],
+    [
+     "Libreria Acqua Alta",
+     1,
+     1.1
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.0
+    ],
+    [
+     "Spettacolo",
+     1,
+     1.0
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.9
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.9
+    ],
+    [
+     "Altro luogo",
+     1,
+     0.8
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.8
+    ],
+    [
+     "Altro luogo",
+     1,
+     0.8
+    ],
+    [
+     "Altro luogo",
+     1,
+     0.8
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.7
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.7
+    ],
+    [
+     "Altro luogo",
+     1,
+     0.7
+    ]
+   ],
+   "zone": [
+    19.6,
+    41.1,
+    32.0,
+    7.3
+   ],
+   "senza_tour": 12,
+   "stesso_numero": 27.1,
+   "quarto": 5,
+   "tre_quarti": 100
+  },
+  "2021": {
+   "recensioni": 6548,
+   "luoghi": 638,
+   "meta": [
+    [
+     "Altro luogo",
+     1,
+     5.2
+    ],
+    [
+     "Palazzo Ducale",
+     0,
+     3.2
+    ],
+    [
+     "Canal Grande",
+     1,
+     3.1
+    ],
+    [
+     "Piazza San Marco",
+     0,
+     2.9
+    ],
+    [
+     "Basilica di San Marco",
+     0,
+     2.9
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     2.3
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.9
+    ],
+    [
+     "Ponte di Rialto",
+     1,
+     1.8
+    ],
+    [
+     "Altro luogo",
+     1,
+     1.6
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.4
+    ],
+    [
+     "Campanile di San Marco",
+     0,
+     1.2
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.2
+    ],
+    [
+     "Caribe Bay",
+     3,
+     1.1
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.1
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.1
+    ],
+    [
+     "Vaporetto",
+     2,
+     1.1
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.1
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.0
+    ],
+    [
+     "Negozio o locale",
+     1,
+     0.9
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.9
+    ],
+    [
+     "Libreria Acqua Alta",
+     1,
+     0.9
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.9
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.9
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.8
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.8
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.8
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.8
+    ],
+    [
+     "Harry's Bar",
+     1,
+     0.7
+    ],
+    [
+     "Collezione Guggenheim",
+     1,
+     0.7
+    ],
+    [
+     "Altro luogo",
+     1,
+     0.6
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.6
+    ],
+    [
+     "Altro luogo",
+     1,
+     0.6
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.6
+    ],
+    [
+     "Spettacolo",
+     1,
+     0.6
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.6
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.6
+    ],
+    [
+     "Altro luogo",
+     1,
+     0.5
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.5
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.5
+    ]
+   ],
+   "zone": [
+    11.8,
+    39.2,
+    40.1,
+    8.8
+   ],
+   "senza_tour": 20,
+   "stesso_numero": 39.0,
+   "quarto": 10,
+   "tre_quarti": 117
+  },
+  "2022": {
+   "recensioni": 10368,
+   "luoghi": 909,
+   "meta": [
+    [
+     "Tour o trasporto",
+     2,
+     5.5
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     3.8
+    ],
+    [
+     "Palazzo Ducale",
+     0,
+     3.3
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     3.2
+    ],
+    [
+     "Piazza San Marco",
+     0,
+     2.8
+    ],
+    [
+     "Canal Grande",
+     1,
+     2.8
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     2.4
+    ],
+    [
+     "Basilica di San Marco",
+     0,
+     2.3
+    ],
+    [
+     "Ponte di Rialto",
+     1,
+     2.2
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.2
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.2
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.1
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.1
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.1
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.0
+    ],
+    [
+     "Harry's Bar",
+     1,
+     1.0
+    ],
+    [
+     "Caribe Bay",
+     3,
+     1.0
+    ],
+    [
+     "Collezione Guggenheim",
+     1,
+     0.9
+    ],
+    [
+     "Libreria Acqua Alta",
+     1,
+     0.9
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.9
+    ],
+    [
+     "Spettacolo",
+     1,
+     0.8
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.8
+    ],
+    [
+     "Campanile di San Marco",
+     0,
+     0.8
+    ],
+    [
+     "Negozio o locale",
+     1,
+     0.8
+    ],
+    [
+     "Vaporetto",
+     2,
+     0.8
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.7
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.7
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.7
+    ],
+    [
+     "Spettacolo",
+     1,
+     0.6
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.6
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.6
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.6
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.5
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.5
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.5
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.5
+    ]
+   ],
+   "zone": [
+    10.8,
+    30.9,
+    52.4,
+    5.9
+   ],
+   "senza_tour": 22,
+   "stesso_numero": 35.6,
+   "quarto": 8,
+   "tre_quarti": 133
+  },
+  "2023": {
+   "recensioni": 11518,
+   "luoghi": 1007,
+   "meta": [
+    [
+     "Tour o trasporto",
+     2,
+     5.9
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     5.4
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     5.4
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     2.9
+    ],
+    [
+     "Palazzo Ducale",
+     0,
+     2.0
+    ],
+    [
+     "Basilica di San Marco",
+     0,
+     1.8
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.8
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.6
+    ],
+    [
+     "Piazza San Marco",
+     0,
+     1.6
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.6
+    ],
+    [
+     "Ponte di Rialto",
+     1,
+     1.3
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.3
+    ],
+    [
+     "Canal Grande",
+     1,
+     1.3
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.3
+    ],
+    [
+     "Harry's Bar",
+     1,
+     1.0
+    ],
+    [
+     "Spettacolo",
+     1,
+     1.0
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     1.0
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.9
+    ],
+    [
+     "Libreria Acqua Alta",
+     1,
+     0.9
+    ],
+    [
+     "Spettacolo",
+     1,
+     0.8
+    ],
+    [
+     "Vaporetto",
+     2,
+     0.8
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.8
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.8
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.7
+    ],
+    [
+     "Caribe Bay",
+     3,
+     0.7
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.7
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.7
+    ],
+    [
+     "Campanile di San Marco",
+     0,
+     0.7
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.7
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.6
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.6
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.6
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.6
+    ],
+    [
+     "Tour o trasporto",
+     2,
+     0.6
+    ]
+   ],
+   "zone": [
+    7.2,
+    26.4,
+    61.1,
+    5.3
+   ],
+   "senza_tour": 30,
+   "stesso_numero": 33.8,
+   "quarto": 7,
+   "tre_quarti": 135
+  }
+ },
+ "mesi": {
+  "San Marco": [
+   4.68,
+   6.69,
+   7.84,
+   9.43,
+   10.4,
+   9.28,
+   9.26,
+   10.12,
+   11.09,
+   9.82,
+   6.13,
+   5.27
+  ],
+  "Resto della città": [
+   5.03,
+   7.3,
+   7.9,
+   9.48,
+   10.03,
+   8.99,
+   8.59,
+   9.71,
+   11.17,
+   9.92,
+   6.5,
+   5.4
+  ],
+  "Tour e mezzi": [
+   3.32,
+   4.91,
+   6.32,
+   8.79,
+   10.7,
+   10.65,
+   11.05,
+   10.66,
+   12.9,
+   11.44,
+   5.25,
+   4.01
+  ],
+  "Costa e terraferma": [
+   2.55,
+   1.22,
+   1.73,
+   4.12,
+   5.67,
+   14.02,
+   22.55,
+   32.04,
+   10.32,
+   2.32,
+   1.18,
+   2.29
+  ]
+ },
+ "paesi": {
+  "2012": {
+   "Italia": 15.1,
+   "Stati Uniti": 24.0
+  },
+  "2013": {
+   "Italia": 15.7,
+   "Stati Uniti": 18.3
+  },
+  "2014": {
+   "Italia": 15.9,
+   "Stati Uniti": 17.6
+  },
+  "2015": {
+   "Italia": 15.5,
+   "Stati Uniti": 18.3
+  },
+  "2016": {
+   "Italia": 16.9,
+   "Stati Uniti": 15.2
+  },
+  "2017": {
+   "Italia": 18.6,
+   "Stati Uniti": 15.0
+  },
+  "2018": {
+   "Italia": 17.0,
+   "Stati Uniti": 17.4
+  },
+  "2019": {
+   "Italia": 17.2,
+   "Stati Uniti": 17.8
+  },
+  "2020": {
+   "Italia": 40.6,
+   "Stati Uniti": 4.1
+  },
+  "2021": {
+   "Italia": 47.8,
+   "Stati Uniti": 9.5
+  },
+  "2022": {
+   "Italia": 22.2,
+   "Stati Uniti": 23.6
+  },
+  "2023": {
+   "Italia": 18.1,
+   "Stati Uniti": 29.9
+  }
+ },
+ "senza_paese": {
+  "2012": 13.8,
+  "2013": 11.4,
+  "2014": 11.1,
+  "2015": 14.0,
+  "2016": 16.5,
+  "2017": 18.4,
+  "2018": 20.3,
+  "2019": 24.2,
+  "2020": 29.2,
+  "2021": 43.0,
+  "2022": 42.2,
+  "2023": 49.3
+ },
+ "tour_e_altro": [
+  18.3,
+  5.1
+ ]
+}
